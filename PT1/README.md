@@ -41,9 +41,21 @@ Il n'existe **aucun** palier « voici la réponse ». La validation finale, c'es
 | Étape | Fichier |
 |-------|---------|
 | Poser le cadre & le mindset | [`00-avant-de-commencer.md`](./00-avant-de-commencer.md) |
+| Préparer son poste | [`outillage.md`](./outillage.md) |
 | Attaquer un volet | [`web/`](./web/) · [`netsec/`](./netsec/) · [`ad/`](./ad/) |
+| S'entraîner l'œil (exercices fictifs) | [`exercices/`](./exercices/) |
+| Rédiger le livrable | [`rapport/`](./rapport/) |
+| Débloquer une impasse | [`quand-je-bloque.md`](./quand-je-bloque.md) |
 | 📖 Vocabulaire | [`glossaire.md`](./glossaire.md) |
 | 🔗 Outils & lectures | [`ressources.md`](./ressources.md) |
+
+## 🎓 Parcours suggéré
+
+1. Lis [`00-avant-de-commencer.md`](./00-avant-de-commencer.md) et [`outillage.md`](./outillage.md).
+2. Échauffe ton œil avec les [`exercices/`](./exercices/) (fictifs, sans lien avec la cible).
+3. Attaque un volet ([`web/`](./web/), [`netsec/`](./netsec/) ou [`ad/`](./ad/)) : méthodo → checklist → indices si besoin.
+4. Rédige tes constats **au fil de l'eau** avec le [`rapport/`](./rapport/).
+5. Bloqué ? [`quand-je-bloque.md`](./quand-je-bloque.md) avant d'ouvrir un indice.
 
 ---
 
